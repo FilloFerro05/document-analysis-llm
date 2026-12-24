@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Segreti: non caricare mai le API key
+.env
+*.env
+
+# File generati dal notebook (vengono ricreati a ogni esecuzione)
+prototipo_llm_documentale/
+corpus/
+outputs/
+faiss_index/
+README_PROGETTO.md
+*.zip
+
+# Sistema operativo ed editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

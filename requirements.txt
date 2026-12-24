@@ -1,0 +1,15 @@
+# Librerie necessarie per eseguire il notebook in locale
+langchain
+langchain-core
+langchain-community
+langchain-openai
+langchain-text-splitters
+faiss-cpu
+pypdf
+python-docx
+reportlab
+pandas
+pydantic
+
+# Per aprire il notebook in locale
+notebook
