@@ -2,7 +2,7 @@
 
 Prototipo in Python che **legge documenti aziendali eterogenei** (PDF, Word, e-mail, testo), li indicizza e genera **insight strutturati per area tematica** e un **memo per il consiglio di amministrazione**. È costruito con LangChain, FAISS e i modelli OpenAI (`gpt-4o-mini` e `text-embedding-3-small`).
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/FilloFerro05/analisi-documentale-llm/blob/main/src/Progetto_Analisi_Documentale_Clienti_con_LLM.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1gDjPKFr3NybymNhJJEAJbpaN8o6q-UPL)
 ---
 
 ## Il problema
